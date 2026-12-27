@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Grace L</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:420px;margin:0 auto;padding:20px;background:#fafafa;color:#111}
+h1{font-size:24px;font-weight:500;margin:0;line-height:1.2}
+.sub{font-size:13px;color:#777;margin:4px 0 20px}
+.card{background:#fff;border:1px solid #e5e5e5;border-radius:12px;padding:16px;margin-bottom:12px}
+.label{font-size:12px;color:#777;margin-bottom:6px}
+.big{font-size:24px;font-weight:500;margin-bottom:10px}
+input,textarea,select{width:100%;box-sizing:border-box;padding:9px;border:1px solid #ddd;border-radius:8px;font-size:14px;font-family:inherit;background:#fff;color:#111}
+button{font-family:inherit;font-size:14px;padding:10px;border-radius:8px;border:none;cursor:pointer}
+.primary{background:#111;color:#fff;width:100%;font-weight:500}
+.row{display:flex;gap:8px}
+.ghost{background:#eee;color:#111}
+.idea{font-size:16px;line-height:1.4;margin:12px 0 14px}
+ul{list-style:none;padding:0;margin:0}
+li{background:#fff;border:1px solid #e5e5e5;border-radius:8px;padding:10px;margin-bottom:6px;font-size:13px;display:flex;gap:8px}
+li span{flex:1}
+li button{background:none;padding:0;color:#999;font-size:13px}
+</style>
+</head>
+<body>
+
+<h1>Date night</h1>
+<div class="sub">for Grace L · Pampanga</div>
+
+<div class="card">
+<div class="label">Next date night</div>
+<div class="big" id="count">no date set</div>
+<input type="date" id="date">
+</div>
+
+<div class="card">
+<div class="label">Category</div>
+<select id="cat">
+<option value="any">any</option>
+<option value="home">home</option>
+<option value="cheap">cheap</option>
+<option value="out">out</option>
+<option value="fancy">fancy</option>
+</select>
+<div class="idea" id="idea">Press shuffle.</div>
+<div class="row">
+<button class="primary" id="shuffle">Shuffle</button>
+<button class="ghost" id="keep">Keep</button>
+</div>
+</div>
+
+<div class="card">
+<div class="label">Kept</div>
+<ul id="favs"></ul>
+</div>
+
+<div class="card">
+<div class="label">A note for Grace</div>
+<textarea id="note" rows="3" placeholder="Something you want to tell her..."></textarea>
+</div>
+
+<script>
+var ideas=[
+["home","Cook something neither of us has made, music on."],
+["home","Blanket fort, snacks, the worst movie we can find on purpose."],
+["home","Each of us picks three songs and explains why."],
+["home","Bake bread and eat it warm with too much butter."],
+["home","Write each other a letter to open in a year."],
+["home","Make a playlist for us and play it while we clean."],
+["cheap","Sisig crawl in Angeles, score each one out of ten."],
+["cheap","Tibok-tibok and buko pie run around San Fernando."],
+["cheap","Public market, five hundred pesos, cook whatever we carry home."],
+["cheap","Sunset at the foot of Arayat with snacks and no plan."],
+["cheap","Coffee and a
